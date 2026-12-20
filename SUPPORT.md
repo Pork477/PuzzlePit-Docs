@@ -2,6 +2,10 @@
 
 [Open PuzzlePit](https://puzzlepit.games/) · [Contact support privately](https://puzzlepit.games/contact)
 
+## The game we picked no longer fits the group
+
+Count the players in the lobby, including the host. Compare that number with the [game limits](README.md#find-a-game). A solo option can have a different minimum in a party. For example, two friends can play Gavel Drop together, but they need a third for Mystery Crate. [Find a replacement](HOSTING.md#when-the-headcount-changes).
+
 ## My invite opens the wrong room or says the party is unavailable
 
 1. Ask the host to confirm that the room is still open. Rooms expire after four hours.

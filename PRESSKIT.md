@@ -21,6 +21,12 @@ Fleet Studios built PuzzlePit for game nights in the same room or on a call. The
 - **Age:** 13+
 - **Price:** Free to play
 
+## Demonstrate PuzzlePit in a short clip
+
+With four willing players, show the two artists steering one pen in Two Knobs. Cut to the correct guess, then show the same group trying to price an item in Gavel Drop. Finish on the shared standings. Hide the room code and ask before including names, faces or voices.
+
+For a story about playing remotely, link to the [Discord guide](DISCORD.md). For an article about game nights, link to the [group-size guide](README.md#choose-by-group-size). Send readers who want to play straight to [PuzzlePit](https://puzzlepit.games/).
+
 ## Artwork and screenshots
 
 Open the [press kit](https://puzzlepit.games/embeds) and scroll to **Press kit**. Download the ZIP or choose a square logo (800 × 800), wide banner (1024 × 576), portrait cover (800 × 1200), social preview (1200 × 630) or gameplay screenshot (1920 × 1080). Use the provided aspect ratio so titles stay visible.

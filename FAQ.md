@@ -6,6 +6,20 @@
 
 Yes. If you like hosting a game night where friends join with a room code, PuzzlePit offers that format with its own games. Everyone plays in a browser or through Discord. The host doesn’t need to buy a party pack, and the group can mix drawing, trivia and bluffing in the same match. PuzzlePit is an independent Fleet Studios game.
 
+[Compare more games by play style](ALTERNATIVES.md), including Quiplash, Fibbage and Drawful.
+
+## What can we play without sharing a screen?
+
+Every player can use their own screen. Try Gavel Drop with two friends or Shill Bidder with four to ten players. Keep the host’s view private so nobody sees a secret clue. [Set up a Discord game night](DISCORD.md).
+
+## What if we only have time for one game?
+
+Choose just one title in **Game library**. Pick Trendline for a shared prediction or Two Knobs for a drawing challenge with 3–10 players. [Preview a turn](EXAMPLES.md) so everyone knows what to do.
+
+## Can we play without speaking or recording?
+
+Yes. For two players, try Trendline and Off the Map. For 3–10, try Ink Budget and Autocorrupt with typed answers. For 11–12, play Gavel Drop and Fizzle. [See more lineups](HOSTING.md).
+
 ## Do we need accounts, downloads or a TV?
 
 No. Each person needs an internet connection and a phone, tablet or computer. Guests can choose a name and join in a browser. A shared TV is optional. Google sign-in lets you carry a profile and progress across devices. Playing inside Discord requires Discord access.
