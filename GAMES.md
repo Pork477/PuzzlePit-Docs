@@ -4,6 +4,8 @@
 
 Select a game title to open its page. The rules below describe group play. Where solo is available, choose Play solo from the home screen for the single-player version.
 
+[See a sample turn for each game](EXAMPLES.md) or [find the closest match to a favorite game](ALTERNATIVES.md).
+
 ## Geography, charts and prices
 
 ### [Postcard](https://puzzlepit.games/games/postcard)

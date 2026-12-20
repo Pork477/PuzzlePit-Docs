@@ -4,6 +4,13 @@
 
 PuzzlePit is a free multiplayer party game by Fleet Studios. Start a private room, invite friends and compete across several minigames on one leaderboard. Everyone plays on their own phone, tablet or computer. Browser guests can join without registering or installing anything. Ages 13+.
 
+## What would you like to play?
+
+- [Find a game like Jackbox, Gartic Phone, GeoGuessr or Extraplot](ALTERNATIVES.md) by the part you enjoyed most.
+- [Plan a game night](HOSTING.md) with lineups for two friends, a quiet group or a full room.
+- [Start a Discord Activity](DISCORD.md) and bring browser players into the same party.
+- [See a sample turn for every game](EXAMPLES.md) before you explain the rules to friends.
+
 ## Host your first game night
 
 1. Open [PuzzlePit](https://puzzlepit.games/) and choose **Create a party**. Pick a display name and character.
@@ -24,9 +31,11 @@ These are suggested lineups. Each row works for the full range shown.
 | 9–10 | Hummable, Autocorrupt, Mystery Crate, Two Knobs |
 | 11–12 | Fizzle, Gavel Drop, Postcard, Off the Map |
 
-**Four friends and no microphones?** Start with Two Knobs so two people draw while two guess. Switch to Mystery Crate for bluffing, then play Trendline and finish with Fizzle. Everyone can play from their own screen.
+**Four players and no microphones?** Start with Two Knobs so two people draw while two guess. Switch to Mystery Crate for bluffing, then play Trendline and finish with Fizzle. Everyone can play from their own screen.
 
 ## Find a game
+
+The player range shows the published game limit. For a party, count at least two people. The Solo column marks separate single-player options.
 
 | Game | Players | Solo | What you do |
 | --- | --- | --- | --- |
